@@ -3,7 +3,8 @@
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { GradientButton } from "@/components/ui/GradientButton";
-import { Github, Linkedin, Instagram, Mail, Code2, Database, Shield, Server } from "lucide-react";
+import { Mail, Code2, Database, Shield, Server } from "lucide-react";
+import { Github, Linkedin, Instagram } from "@/components/ui/Icons";
 import { TagPill } from "@/components/ui/TagPill";
 
 const roles = [

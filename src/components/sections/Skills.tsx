@@ -3,7 +3,8 @@
 import { motion } from "framer-motion";
 import { TagPill } from "@/components/ui/TagPill";
 import { GlassCard } from "@/components/ui/GlassCard";
-import { Code2, MonitorSmartphone, Server, Database, ShieldAlert, Wrench, Users, Github, Figma, Terminal } from "lucide-react";
+import { Code2, MonitorSmartphone, Server, Database, ShieldAlert, Wrench, Users, Terminal } from "lucide-react";
+import { Github } from "@/components/ui/Icons";
 
 const skillCategories = [
   {

@@ -3,7 +3,8 @@
 import { motion } from "framer-motion";
 import { TagPill } from "@/components/ui/TagPill";
 import { GlassCard } from "@/components/ui/GlassCard";
-import { ExternalLink, Github } from "lucide-react";
+import { ExternalLink } from "lucide-react";
+import { Github } from "@/components/ui/Icons";
 
 const projects = [
   {

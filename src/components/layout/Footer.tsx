@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { Github, Linkedin, Mail, Instagram } from "lucide-react";
+import { Mail } from "lucide-react";
+import { Github, Linkedin, Instagram } from "@/components/ui/Icons";
 
 export function Footer() {
   return (
