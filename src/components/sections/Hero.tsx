@@ -80,16 +80,16 @@ export function Hero() {
           </div>
 
           <div className="flex items-center gap-4">
-            <a href="#" className="p-2.5 rounded-full bg-white/5 hover:bg-primary/20 border border-white/10 text-muted hover:text-white transition-all hover:scale-110">
+            <a href="https://github.com/HARIHARAN-2746" target="_blank" rel="noopener noreferrer" className="p-2.5 rounded-full bg-white/5 hover:bg-primary/20 border border-white/10 text-muted hover:text-white transition-all hover:scale-110">
               <Github size={20} />
             </a>
-            <a href="#" className="p-2.5 rounded-full bg-white/5 hover:bg-[#0077b5]/20 border border-white/10 text-muted hover:text-white transition-all hover:scale-110">
+            <a href="https://www.linkedin.com/in/hariharan-m-15797032a" target="_blank" rel="noopener noreferrer" className="p-2.5 rounded-full bg-white/5 hover:bg-[#0077b5]/20 border border-white/10 text-muted hover:text-white transition-all hover:scale-110">
               <Linkedin size={20} />
             </a>
-            <a href="#" className="p-2.5 rounded-full bg-white/5 hover:bg-[#e1306c]/20 border border-white/10 text-muted hover:text-white transition-all hover:scale-110">
+            <a href="https://www.instagram.com/harizz._.offx._?igsh=MWNyaTNjbTh3OWJkbQ==" target="_blank" rel="noopener noreferrer" className="p-2.5 rounded-full bg-white/5 hover:bg-[#e1306c]/20 border border-white/10 text-muted hover:text-white transition-all hover:scale-110">
               <Instagram size={20} />
             </a>
-            <a href="mailto:hello@hariharan.com" className="p-2.5 rounded-full bg-white/5 hover:bg-accent/20 border border-white/10 text-muted hover:text-white transition-all hover:scale-110">
+            <a href="mailto:harimurugan2746@gmail.com" className="p-2.5 rounded-full bg-white/5 hover:bg-accent/20 border border-white/10 text-muted hover:text-white transition-all hover:scale-110">
               <Mail size={20} />
             </a>
           </div>
@@ -108,7 +108,7 @@ export function Hero() {
               <div className="absolute inset-0 bg-gradient-to-t from-[#050816] via-transparent to-transparent z-10" />
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&q=80"
+                src="/profile.jpg"
                 alt="Hariharan M"
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
               />

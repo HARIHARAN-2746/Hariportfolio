@@ -14,27 +14,24 @@ export function Footer() {
           </div>
 
           <div className="flex items-center gap-4">
-            <a href="#" className="p-3 rounded-full bg-white/5 hover:bg-primary/20 hover:text-primary transition-all text-white border border-white/10">
+            <a href="https://www.linkedin.com/in/hariharan-m-15797032a" target="_blank" rel="noopener noreferrer" className="p-3 rounded-full bg-white/5 hover:bg-primary/20 hover:text-primary transition-all text-white border border-white/10">
               <Linkedin size={20} />
             </a>
-            <a href="#" className="p-3 rounded-full bg-white/5 hover:bg-primary/20 hover:text-primary transition-all text-white border border-white/10">
+            <a href="https://github.com/HARIHARAN-2746" target="_blank" rel="noopener noreferrer" className="p-3 rounded-full bg-white/5 hover:bg-primary/20 hover:text-primary transition-all text-white border border-white/10">
               <Github size={20} />
             </a>
-            <a href="mailto:hello@hariharan.com" className="p-3 rounded-full bg-white/5 hover:bg-primary/20 hover:text-primary transition-all text-white border border-white/10">
+            <a href="mailto:harimurugan2746@gmail.com" className="p-3 rounded-full bg-white/5 hover:bg-primary/20 hover:text-primary transition-all text-white border border-white/10">
               <Mail size={20} />
             </a>
-            <a href="#" className="p-3 rounded-full bg-white/5 hover:bg-primary/20 hover:text-primary transition-all text-white border border-white/10">
+            <a href="https://www.instagram.com/harizz._.offx._?igsh=MWNyaTNjbTh3OWJkbQ==" target="_blank" rel="noopener noreferrer" className="p-3 rounded-full bg-white/5 hover:bg-primary/20 hover:text-primary transition-all text-white border border-white/10">
               <Instagram size={20} />
             </a>
           </div>
         </div>
 
         <div className="text-center pt-8 border-t border-white/10 text-sm text-muted">
-          <p className="mb-2">
-            © {new Date().getFullYear()} Hariharan M. All rights reserved.
-          </p>
           <p>
-            Made with <span className="text-red-500">❤️</span> using React, Next.js and Tailwind CSS
+            © {new Date().getFullYear()} Hariharan M. All rights reserved.
           </p>
         </div>
       </div>
