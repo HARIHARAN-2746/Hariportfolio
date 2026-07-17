@@ -38,7 +38,7 @@ export function Hero() {
       <div className="absolute top-1/4 left-1/4 w-[500px] h-[500px] bg-primary/20 rounded-full blur-[120px] -z-10 animate-pulse-slow" />
       <div className="absolute bottom-1/4 right-1/4 w-[400px] h-[400px] bg-secondary/20 rounded-full blur-[100px] -z-10 animate-pulse-slow" style={{ animationDelay: "2s" }} />
 
-      <div className="container mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
+      <div className="container mx-auto px-6 max-w-7xl grid lg:grid-cols-2 gap-12 lg:gap-16 xl:gap-24 items-center">
         {/* Left Content */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -69,7 +69,7 @@ export function Hero() {
             </AnimatePresence>
           </div>
 
-          <p className="text-lg text-muted mb-8 max-w-lg leading-relaxed">
+          <p className="text-lg md:text-xl text-muted mb-8 max-w-2xl leading-relaxed">
             I combine technical expertise with leadership experience to build scalable software products, manage startup operations, and create secure digital solutions. My journey bridges engineering, entrepreneurship, and innovation.
           </p>
 
@@ -102,7 +102,7 @@ export function Hero() {
           transition={{ duration: 0.8, delay: 0.2 }}
           className="relative flex justify-center items-center lg:justify-end"
         >
-          <div className="relative w-72 h-96 lg:w-96 lg:h-[500px]">
+          <div className="relative w-72 h-96 lg:w-[450px] lg:h-[550px] xl:w-[500px] xl:h-[650px]">
             {/* Glowing Glass Card */}
             <div className="absolute inset-0 bg-white/5 border border-white/10 backdrop-blur-sm rounded-2xl overflow-hidden shadow-[0_0_50px_rgba(59,130,246,0.15)] group">
               <div className="absolute inset-0 bg-gradient-to-t from-[#050816] via-transparent to-transparent z-10" />
