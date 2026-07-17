@@ -108,7 +108,7 @@ export function Hero() {
               <div className="absolute inset-0 bg-gradient-to-t from-[#050816] via-transparent to-transparent z-10" />
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/profile.jpg"
+                src="/hari.jpeg"
                 alt="Hariharan M"
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
               />
