@@ -3,7 +3,7 @@
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { GradientButton } from "@/components/ui/GradientButton";
-import { Mail, Code2, Database, Shield, Server } from "lucide-react";
+import { Mail } from "lucide-react";
 import { Github, Linkedin, Instagram } from "@/components/ui/Icons";
 import { TagPill } from "@/components/ui/TagPill";
 
@@ -15,12 +15,7 @@ const roles = [
   "Cyber Security Enthusiast"
 ];
 
-const floatingIcons = [
-  { icon: Code2, x: -30, y: -40, delay: 0 },
-  { icon: Shield, x: 40, y: -20, delay: 0.2 },
-  { icon: Database, x: -40, y: 30, delay: 0.4 },
-  { icon: Server, x: 30, y: 40, delay: 0.6 }
-];
+
 
 export function Hero() {
   const [roleIndex, setRoleIndex] = useState(0);
@@ -114,31 +109,7 @@ export function Hero() {
               />
             </div>
 
-            {/* Floating Icons */}
-            {floatingIcons.map((item, idx) => {
-              const Icon = item.icon;
-              return (
-                <motion.div
-                  key={idx}
-                  animate={{
-                    y: [0, -15, 0],
-                  }}
-                  transition={{
-                    duration: 3,
-                    repeat: Infinity,
-                    ease: "easeInOut",
-                    delay: item.delay
-                  }}
-                  className="absolute p-3 bg-[#050816]/80 backdrop-blur-md border border-white/10 rounded-xl shadow-lg z-20"
-                  style={{
-                    top: `calc(50% + ${item.y}%)`,
-                    left: `calc(50% + ${item.x}%)`,
-                  }}
-                >
-                  <Icon className="text-primary" size={24} />
-                </motion.div>
-              );
-            })}
+
           </div>
         </motion.div>
       </div>
